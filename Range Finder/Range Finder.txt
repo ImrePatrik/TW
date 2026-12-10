@@ -1,5 +1,4 @@
-/* Range Finder by patika30 - version 1.9.091226 */
-/* Outlines every village inside a unit's one-way range around one or more selected villages. */
+/* Range Finder by patika30*/
 javascript: (function RangeFinder() {
     'use strict';
 
